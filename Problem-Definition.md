@@ -1,4 +1,4 @@
-#  Need Statement: 
+#  Need Statement:Design Automatic Medicines dispensing Machine which is portable.
 
 ## 1.1 Question and Answer
 |sno|Questions|Answers|Objective|Function|Constraint|
@@ -31,7 +31,7 @@
 |4|Machine should be used for multiple patient|
 
 # Problem definition version 1.1:-
-Design a automatic pills dispensing machine,which should be portable.
+Design a automatic medicines dispensing machine , which should be portable.
 
 ## 1.4 Identify Constraints
 |SI No|Constraints|

@@ -30,11 +30,14 @@
 |3|Machine should be hygienic|
 |4|Machine should be used for multiple patient|
 
+# Problem definition version 1.1:-
+Design a automatic pills dispensing machine,which should be portable.
+
 ## 1.4 Identify Constraints
 |SI No|Constraints|
 |-----|-----------|
 |1|Machine should be less weighted|
-|2|Dimensions 5 cubic ft|
+|2|Dimensions 1.5 cubic ft|
 |3|Machine should dispense atleast 10-15 pills at once|
 |4|Cost of machine should be within Rs 4000|
 |5|It must be made up of non-toxic material|

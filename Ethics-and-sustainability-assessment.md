@@ -1,14 +1,18 @@
 # Assessment
 1.Aishwarya
-<img src="https://github.com/CEER-G/G1/blob/main/e1.jpg" height=100px width=100px/>
+
+<img src="https://github.com/CEER-G/G1/blob/main/e1.jpg" height=500px width=500px/>
 
 2.Nandeesh
-<img src="   " height=100px width=100px/>
+
+<img src="https://github.com/CEER-G/G1/blob/main/e2.jpg" height=500px width=500px/>
 
 
 
 3.Chaitan
+
 <img src="   " height=100px width=100px/>
 
 4.Shreya
+
 <img src="   " height=100px width=100px/>

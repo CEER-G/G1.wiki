@@ -11,8 +11,8 @@
 
 3.Chaitan
 
-<img src="   " height=100px width=100px/>
+<img src="https://github.com/CEER-G/G1/blob/main/e5.jpg" height=500px width=500px/>
 
 4.Shreya
 
-<img src="   " height=100px width=100px/>
+<img src="   " height=500px width=500px/>

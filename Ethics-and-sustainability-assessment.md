@@ -1,6 +1,6 @@
 # Assessment
 1.Aishwarya
-<img src="   " height=100px width=100px/>
+<img src="https://github.com/CEER-G/G1/blob/main/e1.jpg" height=100px width=100px/>
 
 2.Nandeesh
 <img src="   " height=100px width=100px/>
